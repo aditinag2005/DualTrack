@@ -1,0 +1,46 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Enter Product ID -->
+    <EditText
+        android:id="@+id/etProductId"
+        android:hint="Enter Product ID (P101)"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSelectDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Date"
+        android:layout_margin="10dp"/>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnFetch"
+        android:text="Track Product"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Product Details -->
+    <!--<TextView
+        android:id="@+id/tvDetails"
+        android:text="Product Details"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>-->
+
+
+
+    <!-- Tracking History -->
+    <TextView
+        android:id="@+id/tvTracking"
+        android:text="Tracking History"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

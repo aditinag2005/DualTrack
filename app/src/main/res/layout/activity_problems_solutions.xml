@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Problems and Solutions"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="12dp"
+        android:gravity="center"/>
+
+    <!-- Table Header with Horizontal Scroll -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#DDDDDD"
+            android:padding="8dp">
+
+            <TextView android:layout_width="50dp" android:layout_height="wrap_content" android:text="SrNo" android:textStyle="bold"/>
+            <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="ProductID" android:textStyle="bold"/>
+            <TextView android:layout_width="150dp" android:layout_height="wrap_content" android:text="ProductName" android:textStyle="bold"/>
+            <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Batch" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Location" android:textStyle="bold"/>
+            <TextView android:layout_width="200dp" android:layout_height="wrap_content" android:text="Email" android:textStyle="bold"/>
+            <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Problem" android:textStyle="bold"/>
+            <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Resolve" android:textStyle="bold"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- RecyclerView wrapped in HorizontalScrollView -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerProblems"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"/>
+    </HorizontalScrollView>
+
+</LinearLayout>

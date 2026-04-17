@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Technical Head Dashboard"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnViewProduction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Work Status"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnProductTracking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Tracking"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnApproveReject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Problems and Solutions"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnAssignWork"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assign Work to Employees"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnDailyReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Report"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnMonthlyReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monthly Report"/>
+
+    </LinearLayout>
+
+</ScrollView>

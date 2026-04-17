@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DualTrack</string>
+
+    <string-array name="status_options">
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+
+</resources>
